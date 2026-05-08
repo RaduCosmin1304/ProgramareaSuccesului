@@ -1,0 +1,369 @@
+# Documentație oficială proiect — **Programarea Succesului**
+
+## 1. Prezentare generală
+
+**Programarea Succesului** este site-ul oficial de prezentare al companiei și al activității de consultanță, business coaching și dezvoltare organizațională coordonată de Gabriel Radu.
+
+Platforma are rolul de a susține poziționarea brandului în piață, de a transmite credibilitate și autoritate și de a transforma vizitatorii în potențiali clienți, parteneri sau contacte de business.
+
+Site-ul este construit ca o experiență completă de brand, nu ca o simplă pagină de prezentare. El combină elemente de comunicare strategică, dovadă socială, educație, ofertare și conversie.
+
+---
+
+## 2. Obiectivele site-ului
+
+Site-ul urmărește câteva obiective clare:
+
+* prezentarea profesională a companiei și a expertului din spatele brandului;
+* explicarea clară a serviciilor și a valorii oferite;
+* creșterea încrederii prin rezultate, apariții publice, testimoniale și exemple vizuale;
+* generarea de interes pentru resurse, articole și oferte;
+* facilitarea contactului și a interacțiunii cu publicul-țintă;
+* susținerea procesului comercial prin elemente de tip shop, cont și coș de cumpărături.
+
+---
+
+## 3. Publicul-țintă
+
+Platforma este adresată în principal următoarelor categorii:
+
+* antreprenori;
+* CEO;
+* manageri;
+* top manageri;
+* decidenți din IMM-uri;
+* persoane interesate de management, leadership, recrutare, evaluare și dezvoltare de business.
+
+Mesajele din site sunt construite astfel încât să vorbească pe înțelesul unui public de business, cu accent pe rezultate, structură, eficiență și control organizațional.
+
+---
+
+# 4. Lectura documentației pe niveluri
+
+Acest document este scris astfel încât să poată fi folosit de mai multe categorii de cititori:
+
+## 4.1. Pentru CEO, manageri și alte roluri nontehnice
+
+Această parte explică ce face site-ul, de ce există fiecare secțiune și care este rolul ei în comunicarea de business.
+
+## 4.2. Pentru seniori, dezvoltatori și colaboratori tehnici
+
+A doua parte descrie structura proiectului, organizarea fișierelor, funcționarea serverului, logica front-end și punctele importante pentru mentenanță sau extindere.
+
+---
+
+# PARTEA I. Explicație de business pentru management și stakeholderi nontehnici
+
+## 5. Structura paginii principale
+
+Pagina principală este construită în mai multe secțiuni, fiecare având un rol precis în prezentarea brandului și în ghidarea vizitatorului.
+
+### 5.1. Zona de contact și meniul principal
+
+În partea de sus a paginii sunt afișate datele de contact, iconițele sociale, meniul de navigare, bara de căutare și accesul la coșul de cumpărături.
+
+Această zonă oferă acces imediat la informațiile esențiale și contribuie la o imagine profesionistă și organizată.
+
+### 5.2. Zona Hero
+
+Secțiunea Hero este mesajul de intrare în site și introduce imediat publicul-țintă:
+
+**„Ești Antreprenor sau CEO și te confrunți cu provocări în conducerea echipei sau creșterea afacerii?”**
+
+Rolul acestei zone este să comunice direct problema clientului și să poziționeze brandul ca soluție relevantă. Este o secțiune de captare a atenției și de aliniere la nevoile reale ale vizitatorului.
+
+### 5.3. Zona „Despre”
+
+Această secțiune oferă o prezentare scurtă a lui Gabriel Radu și a rolului său în cadrul brandului.
+
+Aici sunt comunicate elemente care susțin autoritatea:
+
+* fondator al brandului Programarea Succesului®;
+* Executive Coach certificat;
+* Business Mentor;
+* autor al Sistemelor și Programelor BUSINESS OPTIMIZER.
+
+Această zonă răspunde la întrebarea: „Cine stă în spatele serviciilor și de ce ar trebui să aibă încredere în el?”
+
+### 5.4. Zona de apariții publice
+
+Această secțiune are rolul de a demonstra vizibilitatea profesională a brandului.
+
+Aparițiile publice transmit apartenență la mediul de business și sugerează recunoaștere în industrie.
+
+### 5.5. Zonele de expertiză
+
+Aici sunt prezentate domeniile principale de competență:
+
+* Management
+* Leadership
+* Marketing
+* Vânzări
+
+Această secțiune ajută vizitatorul să înțeleagă rapid în ce arii activează brandul și care este aria de valoare.
+
+### 5.6. Zona de cifre
+
+Aceasta este secțiunea de validare prin date concrete. Sunt afișate performanțe și repere cantitative precum:
+
+* ani de experiență;
+* număr de antreprenori și CEO sprijiniți;
+* ore de consultanță;
+* număr de industrii deservite.
+
+Pentru un public de management, această zonă este importantă deoarece transformă mesajul de brand într-unul susținut de rezultate măsurabile.
+
+### 5.7. Zona „O parte dintre clienți”
+
+Aici sunt afișate exemple de colaborări sau clienți.
+
+Scopul secțiunii este să transmită că serviciile au fost folosite de alte organizații și că brandul are deja o bază de experiență și relații profesionale.
+
+### 5.8. Galeria foto
+
+Galeria foto oferă dovadă vizuală a interacțiunilor și a activității reale.
+
+Este o formă de transparență și un instrument de consolidare a credibilității.
+
+### 5.9. Secțiunea de prezentare a valorii
+
+Blocul „Cum te susțin în dezvoltarea durabilă a afacerii tale?” explică abordarea de lucru și modul în care Sistemele și Programele BUSINESS OPTIMIZER aduc ordine, structură și eficiență în companie.
+
+Această zonă le oferă decidenților o imagine clară asupra modului de lucru și a beneficiilor strategice.
+
+### 5.10. Secțiunea SP — Sistemele și Programele
+
+Aceasta este zona de ofertă principală. Ea explică diferența dintre sistemele de lucru și programele personalizate și arată cum sunt construite soluțiile business.
+
+Din punct de vedere comercial, această secțiune are rolul de a transforma interesul într-o direcție concretă de colaborare.
+
+### 5.11. Secțiunea cu tab-uri tematice
+
+Această zonă conține trei subsecțiuni importante:
+
+* Management & Leadership
+* Recrutare & Inducție
+* Evaluarea angajaților
+
+Fiecare tab oferă o prezentare clară și detaliată a unui produs sau sistem. Această structură permite citirea conținutului fără aglomerarea paginii și este potrivită pentru un site oficial care trebuie să transmită ordine și claritate.
+
+### 5.12. Testimoniale și opinii
+
+Secțiunea cu opiniile clienților consolidează încrederea prin experiențe reale.
+
+Într-un context corporate, testimoniale înseamnă validare externă și confirmarea că brandul produce rezultate.
+
+### 5.13. Resurse gratuite
+
+Această secțiune oferă acces gratuit la materiale demonstrative sau instrumente utile.
+
+Rolul ei este dublu:
+
+* oferă valoare imediată;
+* permite vizitatorului să testeze calitatea conținutului înainte de o decizie comercială.
+
+### 5.14. Articolele recente
+
+Zona de articole consolidează componenta de expertiză și educație.
+
+Articolele sprijină atât imaginea de autoritate, cât și vizibilitatea organică a site-ului.
+
+### 5.15. Footerul
+
+Footerul închide pagina și oferă linkuri utile, informații de bază și elemente de identificare finală.
+
+Este o zonă de navigare secundară și de încheiere a experienței utilizatorului.
+
+---
+
+## 6. Funcțiile de business ale întregului site
+
+Site-ul nu are doar rol informativ. El îndeplinește și funcții concrete de business:
+
+* prezintă compania într-un mod profesionist;
+* sprijină imaginea de expertiză și încredere;
+* oferă materiale gratuite pentru atragerea și educarea publicului;
+* construiește trasee clare către contact, shop și alte pagini;
+* susține conversia și relația pe termen lung cu utilizatorii.
+
+---
+
+# PARTEA II. Documentație tehnică pentru dezvoltare și mentenanță
+
+## 7. Arhitectura proiectului
+
+Proiectul este construit ca o aplicație web simplă, bazată pe:
+
+* **HTML** pentru structură;
+* **CSS** pentru prezentare;
+* **JavaScript** pentru interactivitate;
+* **Node.js + Express** pentru livrarea site-ului;
+* **Vitest + Supertest** pentru testare.
+
+Această arhitectură este adecvată pentru un site de prezentare cu conținut bogat, care trebuie să rămână ușor de întreținut și de extins.
+
+---
+
+## 8. Structura fișierelor
+
+### 8.1. Fișiere principale
+
+* `server.js` — serverul Express;
+* `package.json` — dependențe, scripturi și configurare generală;
+* `vitest.config.js` — configurarea testelor;
+* `server.test.js` — testele de bază ale serverului.
+
+### 8.2. Pagina principală
+
+* `html/index.html` — structura completă a homepage-ului.
+
+### 8.3. Stiluri
+
+Fișierele CSS sunt împărțite pe secțiuni funcționale:
+
+* `navbar.css`
+* `hero.css`
+* `about.css`
+* `cifre.css`
+* `contacts.css`
+* `evaluare.css`
+* `articole.css`
+* `footer.css`
+* `media.css`
+* `SP.css`
+
+Această împărțire este utilă pentru că permite editarea rapidă a unei singure zone fără a afecta întregul site.
+
+### 8.4. JavaScript
+
+* `js/script.js` — conține logica pentru carusele și inițializarea componentelor interactive.
+
+### 8.5. Resurse media
+
+Directorul `pictures` este împărțit pe subfoldere în funcție de conținutul vizual:
+
+* `aparitii`
+* `articole`
+* `businessOptimizer`
+* `clienti`
+* `clientiMin`
+* `expertiza`
+* `galerie`
+* `hero`
+* `resurseGratuite`
+* `sistemePrograme`
+* `togleable`
+
+Această organizare este potrivită pentru un proiect aflat în dezvoltare activă.
+
+---
+
+## 9. Serverul Express
+
+Serverul are rolul de a livra resursele site-ului și de a răspunde la cererile HTTP.
+
+### 9.1. Funcționare
+
+* servește fișierele statice din `html`;
+* expune fișierele CSS prin ruta `/css`;
+* expune fișierele JavaScript prin ruta `/js`;
+* expune imaginile prin ruta `/pictures`;
+* trimite `index.html` la ruta principală `/`;
+* returnează `404 Not Found` pentru rute invalide.
+
+### 9.2. Comportament în testare
+
+Serverul nu pornește listener-ul atunci când mediul este `test`. Astfel, testele pot importa aplicația și pot verifica răspunsurile fără să ruleze un port real.
+
+Aceasta este o soluție corectă pentru testare automată în Node.js.
+
+---
+
+## 10. Testare
+
+### 10.1. Teste existente
+
+Testele actuale verifică:
+
+* încărcarea paginii principale;
+* accesul la un fișier CSS;
+* accesul la un fișier JS;
+* răspunsul 404 pentru o pagină inexistentă.
+
+### 10.2. Valoarea testelor
+
+Aceste teste confirmă că serverul și rutele de bază funcționează și oferă o bază minimă pentru stabilitate.
+
+Pentru un proiect aflat în evoluție, acesta este un punct de pornire bun pentru extinderea suitei de testare.
+
+---
+
+## 11. JavaScript-ul de interactivitate
+
+Fișierul `script.js` se ocupă în principal de carusele.
+
+### 11.1. Funcții principale
+
+* `setupInfiniteCarousel(...)`
+* `setupAutoplayInfiniteCarousel(...)`
+* `initCarousels()`
+
+### 11.2. Rol tehnic
+
+Aceste funcții:
+
+* identifică elementele de tip track;
+* clonează elementele pentru efect de continuitate;
+* controlează mișcarea în carousel;
+* gestionează tranzițiile;
+* asigură autoplay pentru anumite secțiuni;
+* expun funcții de control pentru butoanele de navigare.
+
+### 11.3. Observație de mentenanță
+
+Funcționalitatea caruselelor este reutilizată în mai multe secțiuni. Din perspectiva dezvoltării ulterioare, este utilă păstrarea unui singur mecanism standardizat pentru a reduce redundanța și riscul de diferențe între componente.
+
+---
+
+## 12. Observații de structură pentru dezvoltarea viitoare
+
+### 12.1. Ce este bine în forma actuală
+
+* proiectul are o identitate vizuală coerentă;
+* secțiunile sunt clare și separate tematic;
+* există o bază bună pentru comunicare corporate;
+* serverul și resursele statice sunt configurate corect;
+* testarea minimă este deja prezentă.
+
+### 12.2. Ce poate fi îmbunătățit în etapele următoare
+
+* înlocuirea linkurilor provizorii cu rute reale;
+* separarea mai strictă a CSS-ului pe componente;
+* reducerea selectoarelor globale care pot produce efecte secundare;
+* rafinarea structurii pentru shop, contact și contul meu;
+* extinderea testelor automate;
+* integrarea unei soluții de administrare a conținutului;
+* conectarea căutării și coșului la o logică reală de business.
+
+---
+
+## 13. Recomandare de prezentare internă
+
+Pentru prezentare către management sau către un stakeholder nontehnic, documentul poate fi citit astfel:
+
+1. mai întâi scopul site-ului;
+2. apoi structura paginii principale;
+3. după aceea rolul fiecărei secțiuni în business;
+4. la final, partea tehnică pentru echipa de dezvoltare.
+
+Această ordine ajută cititorul să înțeleagă mai întâi valoarea de business și abia apoi modul de implementare.
+
+---
+
+## 14. Concluzie
+
+**Programarea Succesului** este un site oficial de companie construit pentru a susține poziționarea premium, credibilitatea și conversia în mediul de business.
+
+Pe partea de comunicare, site-ul transmite experiență, autoritate și rezultate. Pe partea tehnică, proiectul are o structură curată, ușor de extins și potrivită pentru dezvoltare în echipă.
+
+Documentația de față este gândită ca material de lucru pentru două categorii de cititori: managementul care are nevoie să înțeleagă valoarea și scopul site-ului, și echipa tehnică ce are nevoie de structură și orientare pentru dezvoltare ulterioară.
